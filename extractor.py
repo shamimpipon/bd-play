@@ -42,15 +42,17 @@ def _playback_with_bearer(channel_id, bearer_token, cookie_header=""):
     except Exception as e:
         print(f"[-] urllib playback failed for {channel_id}: {e}")
 
-    # curl fallback (TLS fingerprint bypass)
+    # curl fallback (TLS fingerprint + full browser headers)
     try:
         cmd = [
             "curl", "-s", "-X", "POST", playback_url,
             "-H", "Origin: https://toffeelive.com",
             "-H", "Referer: https://toffeelive.com/",
+            "-H", "Accept: application/json, text/plain, */*",
+            "-H", "Accept-Language: en-US,en;q=0.9",
             "-H", "Content-Type: application/json",
             "-H", f"Authorization: Bearer {bearer_token}",
-            "-H", "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "-H", "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             "-d", "{}"
         ]
         if cookie_header:
@@ -60,6 +62,7 @@ def _playback_with_bearer(channel_id, bearer_token, cookie_header=""):
         stream_url = pb_data.get("playbackDetails", {}).get("data", [{}])[0].get("url", "")
         if "edge-cache-token=" in stream_url:
             return stream_url.split("edge-cache-token=")[1].split("&")[0]
+        print(f"[-] curl playback unexpected JSON for {channel_id}: {out[:160]}")
     except Exception as e:
         print(f"[-] curl playback failed for {channel_id}: {e}")
 

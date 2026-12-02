@@ -705,7 +705,7 @@ async function getSportToken(env) {
   }
 
   try {
-    const ghRes = await fetch("https://raw.githubusercontent.com/shamimpipon/bd-play/main/toffee_tokens.json", {
+    const ghRes = await fetch(`https://raw.githubusercontent.com/shamimpipon/bd-play/main/toffee_tokens.json?t=${Math.floor(now / 60000)}`, {
       headers: { "User-Agent": "Mozilla/5.0" },
       cf: { cacheTtl: 60 }
     });

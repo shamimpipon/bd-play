@@ -147,7 +147,7 @@ async function getAutoRefreshedSportToken(env) {
 
   // গিটহাব টোকেন ব্রিজ ব্যাকআপ (যদি ক্লাউডফ্লেয়ার IP ব্লক থাকে)
   try {
-    const ghRes = await fetch("https://raw.githubusercontent.com/shamimpipon/bd-play/main/toffee_tokens.json", {
+    const ghRes = await fetch(`https://raw.githubusercontent.com/shamimpipon/bd-play/main/toffee_tokens.json?t=${Math.floor(now / 60000)}`, {
       headers: { "User-Agent": "Mozilla/5.0" },
       cf: { cacheTtl: 60 }
     });
