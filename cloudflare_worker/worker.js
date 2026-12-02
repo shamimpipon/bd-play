@@ -646,6 +646,19 @@ async function getSportToken(env) {
   if (cachedSportToken && isSportTokenValid(cachedSportToken) && (now - lastSportTokenFetchTime < 45 * 60 * 1000)) {
     return cachedSportToken;
   }
+  if (env && env.SPORT_TOKEN && isSportTokenValid(env.SPORT_TOKEN)) {
+    return env.SPORT_TOKEN;
+  }
+  if (env && env.TOFFEE_KV) {
+    try {
+      const kvToken = await env.TOFFEE_KV.get("SPORT_TOKEN");
+      if (isSportTokenValid(kvToken)) {
+        cachedSportToken = kvToken;
+        lastSportTokenFetchTime = now;
+        return kvToken;
+      }
+    } catch (e) {}
+  }
 
   // সাবস্ক্রাইবার পেইড সেশন দিয়ে অটো-রিফ্রেশ (env -> KV -> ডিফল্ট কনফিগ)
   const subCandidates = [];
@@ -1060,6 +1073,18 @@ async function getActiveToken(env) {
   const now = Date.now();
   if (cachedToken && isSportTokenValid(cachedToken) && (now - lastTokenFetchTime < 15 * 60 * 1000)) {
     return cachedToken;
+  }
+
+  // ৩. শেয়ার্ড KV-তে বৈধ টোকেন থাকলে সাথে সাথে ব্যবহার
+  if (env && env.TOFFEE_KV) {
+    try {
+      const kvToken = await env.TOFFEE_KV.get("ACTIVE_TOKEN");
+      if (isSportTokenValid(kvToken)) {
+        cachedToken = kvToken;
+        lastTokenFetchTime = now;
+        return kvToken;
+      }
+    } catch (e) {}
   }
 
   // ৩. সরাসরি Toffee-র সার্ভার থেকে ফ্রেশ টোকেন নেওয়ার চেষ্টা

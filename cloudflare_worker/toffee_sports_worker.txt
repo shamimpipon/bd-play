@@ -75,6 +75,22 @@ async function getAutoRefreshedSportToken(env) {
     return cachedSubscriberEdgeToken;
   }
 
+  // ১. শেয়ার্ড KV-তে বৈধ টোকেন থাকলে (রাউটার / পিসি থেকে পুশ করা) সাথে সাথে ব্যবহার
+  if (env && env.SPORT_TOKEN && isTokenValid(env.SPORT_TOKEN)) {
+    return env.SPORT_TOKEN;
+  }
+  if (env && env.TOFFEE_KV) {
+    try {
+      const kvSport = await env.TOFFEE_KV.get("SPORT_TOKEN");
+      if (isTokenValid(kvSport)) {
+        cachedSubscriberEdgeToken = kvSport;
+        lastSubscriberEdgeTokenFetch = now;
+        lastTokenRefreshDebug = "OK (KV / Router)";
+        return kvSport;
+      }
+    } catch (e) {}
+  }
+
   // সব সম্ভাব্য সাবস্ক্রাইবার কি সংগ্রহ (env -> KV -> ডিফল্ট কনফিগ)
   const subCandidates = [];
   if (env && env.SUBSCRIBER_TOKEN && env.SUBSCRIBER_TOKEN.length > 30) {
@@ -564,6 +580,7 @@ export default {
       let secret = url.searchParams.get("secret");
       let newSubscriberToken = url.searchParams.get("set_subscriber") || url.searchParams.get("subscriber_token");
       let newSportToken = url.searchParams.get("set_sport") || url.searchParams.get("sport_token");
+      let newLinearToken = url.searchParams.get("set_linear") || url.searchParams.get("linear_token") || url.searchParams.get("active_token");
 
       if (request.method === "POST") {
         try {
@@ -571,6 +588,7 @@ export default {
           if (body.secret) secret = body.secret;
           if (body.set_subscriber || body.subscriber_token) newSubscriberToken = body.set_subscriber || body.subscriber_token;
           if (body.set_sport || body.sport_token) newSportToken = body.set_sport || body.sport_token;
+          if (body.set_linear || body.linear_token || body.active_token) newLinearToken = body.set_linear || body.linear_token || body.active_token;
         } catch (e) {}
       }
 
@@ -585,7 +603,13 @@ export default {
         await env.TOFFEE_KV.put("SUBSCRIBER_TOKEN", newSubscriberToken);
       }
       if (newSportToken && env && env.TOFFEE_KV) {
-        await env.TOFFEE_KV.put("SPORT_TOKEN", newSportToken);
+        await env.TOFFEE_KV.put("SPORT_TOKEN", newSportToken, { expirationTtl: 7200 });
+        cachedSubscriberEdgeToken = newSportToken;
+        lastSubscriberEdgeTokenFetch = Date.now();
+        lastTokenRefreshDebug = "OK (KV / Router)";
+      }
+      if (newLinearToken && env && env.TOFFEE_KV) {
+        await env.TOFFEE_KV.put("ACTIVE_TOKEN", newLinearToken, { expirationTtl: 3600 });
       }
 
       const activeToken = await getAutoRefreshedSportToken(env);
