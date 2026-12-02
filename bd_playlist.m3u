@@ -2,7 +2,7 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 04:30:31 AM 03-12-2026
+# last_update: 04:45:27 AM 03-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Chelsea v Crystal palace)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/ec4e6b8f-2256-4d66-aaaa-48a646722deb.png" group-title="Sports",EPL channel 1 (Chelsea v Crystal palace)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
@@ -20,12 +20,6 @@ https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="6y_b4poBNnOkwJLWmn7X" tvg-name="EPL Channel 6 (Bournemouth v Brighton and Hove Albion)" tvg-logo="https://assets-prod.services.toffeelive.com/6y_b4poBNnOkwJLWmn7X/posters/c9e17685-a50e-4be2-8062-75a81fb76a66.png" group-title="Sports",EPL Channel 6 (Bournemouth v Brighton and Hove Albion)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="li_llpsBNnOkwJLWzf3P" tvg-name="EPL channel 7 (Brentford v Arsenal)" tvg-logo="https://assets-prod.services.toffeelive.com/li_llpsBNnOkwJLWzf3P/posters/37b87442-939f-4c2a-ae51-96f415921199.png" group-title="Sports",EPL channel 7 (Brentford v Arsenal)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="x3volpsBcqxnFHJBS5w8" tvg-name="EPL channel 8 (Newcastle United v Manchester United)" tvg-logo="https://assets-prod.services.toffeelive.com/x3volpsBcqxnFHJBS5w8/posters/8f0ae328-cc88-4007-8ccc-72a328a9e40b.png" group-title="Sports",EPL channel 8 (Newcastle United v Manchester United)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
