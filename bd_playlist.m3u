@@ -2,7 +2,31 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 05:30:29 PM 02-12-2026
+# last_update: 05:52:38 PM 02-12-2026
+
+#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Chelsea v Crystal palace)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/ec4e6b8f-2256-4d66-aaaa-48a646722deb.png" group-title="Sports",EPL channel 1 (Chelsea v Crystal palace)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="Mi1QqZgBNnOkwJLWxggo" tvg-name="EPL channel 2 (Hull City v Nottingham Forest)" tvg-logo="https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/a2f695ae-6721-4bcd-ad68-ca4094f8eb40.png" group-title="Sports",EPL channel 2 (Hull City v Nottingham Forest)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="Pi1TqZgBNnOkwJLWVggf" tvg-name="EPL channel 3 (Liverpool v Sunderland)" tvg-logo="https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/e59f390e-fc5b-42a1-b220-139ffb096476.png" group-title="Sports",EPL channel 3 (Liverpool v Sunderland)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="OyEz-ZgBEef-9-uVnhcx" tvg-name="EPL Channel 4 (Manchester City v Leeds United)" tvg-logo="https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/8b5a4c40-a51f-4252-b645-d0340139485b.png" group-title="Sports",EPL Channel 4 (Manchester City v Leeds United)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="6CHi_5gBEef-9-uV-Bx_" tvg-name="EPL Channel 5 (Aston Villa v Everton)" tvg-logo="https://assets-prod.services.toffeelive.com/6CHi_5gBEef-9-uV-Bx_/posters/b4378c76-4168-4cc4-b004-ecddd857e23c.png" group-title="Sports",EPL Channel 5 (Aston Villa v Everton)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="6y_b4poBNnOkwJLWmn7X" tvg-name="EPL Channel 6 (Bournemouth v Brighton and Hove Albion)" tvg-logo="https://assets-prod.services.toffeelive.com/6y_b4poBNnOkwJLWmn7X/posters/c9e17685-a50e-4be2-8062-75a81fb76a66.png" group-title="Sports",EPL Channel 6 (Bournemouth v Brighton and Hove Albion)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="li_llpsBNnOkwJLWzf3P" tvg-name="EPL channel 7 (Brentford v Arsenal)" tvg-logo="https://assets-prod.services.toffeelive.com/li_llpsBNnOkwJLWzf3P/posters/37b87442-939f-4c2a-ae51-96f415921199.png" group-title="Sports",EPL channel 7 (Brentford v Arsenal)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="x3volpsBcqxnFHJBS5w8" tvg-name="EPL channel 8 (Newcastle United v Manchester United)" tvg-logo="https://assets-prod.services.toffeelive.com/x3volpsBcqxnFHJBS5w8/posters/8f0ae328-cc88-4007-8ccc-72a328a9e40b.png" group-title="Sports",EPL channel 8 (Newcastle United v Manchester United)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
 https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1796149829~Starts=1796146229~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiODA0YmNiOTQtNDljOC00NTQyLTk3YmItODJiMGVjYTNlZmZhIn0~Signature=lqHUD-Y5u7ghn0WR_tj083E2K0JluQrKcdzRfUQeFp50K0R68Tm6fu1K2yE8OH4StTfLTh0LGCRoJk_E1e0MCw
