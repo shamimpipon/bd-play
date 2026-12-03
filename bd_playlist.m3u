@@ -2,9 +2,9 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 09:45:30 AM 03-12-2026
+# last_update: 10:00:37 AM 03-12-2026
 
-#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Chelsea v Crystal palace)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/ec4e6b8f-2256-4d66-aaaa-48a646722deb.png" group-title="Sports",EPL channel 1 (Chelsea v Crystal palace)
+#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Tottenham Hotspur v Fulham)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/15fc9916-45f2-499e-973b-805b7c4f9351.png" group-title="Sports",EPL channel 1 (Tottenham Hotspur v Fulham)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="Mi1QqZgBNnOkwJLWxggo" tvg-name="EPL channel 2 (Hull City v Nottingham Forest)" tvg-logo="https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/a2f695ae-6721-4bcd-ad68-ca4094f8eb40.png" group-title="Sports",EPL channel 2 (Hull City v Nottingham Forest)
