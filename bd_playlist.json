@@ -3,16 +3,16 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "01:00:39 AM 05-12-2026"
+        "last_update": "01:15:33 AM 05-12-2026"
     },
     "channels": [
         {
             "channel_id": "JS1AqZgBNnOkwJLWlwg-",
-            "channel_name": "EPL channel 1 (Chelsea v Liverpool)",
+            "channel_name": "EPL channel 1 (Brentford v Manchester City)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/4ed3a6ef-d2c9-434e-8e15-897330668379.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/f6b6a3b1-c498-40c6-8084-65019673ae81.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
