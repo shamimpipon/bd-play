@@ -2,7 +2,7 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 02:15:28 AM 06-12-2026
+# last_update: 02:30:35 AM 06-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Brentford v Manchester City)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/cc1e2ba4-e9df-4606-bcbf-7005cad2cd65.png" group-title="Sports",EPL channel 1 (Brentford v Manchester City)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
@@ -14,9 +14,6 @@ https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="OyEz-ZgBEef-9-uVnhcx" tvg-name="EPL Channel 4 (Leeds United v Ipswich Town)" tvg-logo="https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/1eb2aca3-f3f2-4a4c-b73f-c1b9529d4367.png" group-title="Sports",EPL Channel 4 (Leeds United v Ipswich Town)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="6y_b4poBNnOkwJLWmn7X" tvg-name="EPL Channel 6 (Nottingham Forest v Brighton and Hove Albion)" tvg-logo="https://assets-prod.services.toffeelive.com/6y_b4poBNnOkwJLWmn7X/posters/f90d4224-19ad-41b5-88c8-9c3b543f8386.png" group-title="Sports",EPL Channel 6 (Nottingham Forest v Brighton and Hove Albion)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
