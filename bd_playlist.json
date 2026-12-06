@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "11:00:37 AM 06-12-2026"
+        "last_update": "11:15:27 AM 06-12-2026"
     },
     "channels": [
         {
@@ -25,11 +25,11 @@
         },
         {
             "channel_id": "Mi1QqZgBNnOkwJLWxggo",
-            "channel_name": "EPL channel 2 (Aston Villa v Crystal Palace)",
+            "channel_name": "EPL channel 2 (Everton v Fulham)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/c82a4d71-8230-407d-90e4-aa0cd50a4e24.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/d44e0d35-92b7-4058-83d8-79e0a4995505.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
@@ -42,11 +42,11 @@
         },
         {
             "channel_id": "Pi1TqZgBNnOkwJLWVggf",
-            "channel_name": "EPL channel 3 (Bournemouth v Hull City)",
+            "channel_name": "EPL channel 3 (Newcastle United v Sunderland)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/61607010-a044-4a79-92ec-8cea1c232f6d.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/8f4ae93e-fb2f-46ce-9d02-2ec646e9f73b.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
@@ -59,11 +59,11 @@
         },
         {
             "channel_id": "OyEz-ZgBEef-9-uVnhcx",
-            "channel_name": "EPL Channel 4 (Leeds United v Ipswich Town)",
+            "channel_name": "EPL Channel 4 (Tottenham Hotspur v Arsenal)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/1eb2aca3-f3f2-4a4c-b73f-c1b9529d4367.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/7d9bb2fe-c108-4970-9c35-bf32ee992a63.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
