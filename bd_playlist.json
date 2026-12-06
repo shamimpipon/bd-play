@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "11:27:53 PM 06-12-2026"
+        "last_update": "11:30:34 PM 06-12-2026"
     },
     "channels": [
         {
@@ -13,40 +13,6 @@
             "genre": "Sports",
             "tags": "sports,dynamic_live",
             "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/cc1e2ba4-e9df-4606-bcbf-7005cad2cd65.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "Mi1QqZgBNnOkwJLWxggo",
-            "channel_name": "EPL channel 2 (Everton v Fulham)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/d44e0d35-92b7-4058-83d8-79e0a4995505.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "Pi1TqZgBNnOkwJLWVggf",
-            "channel_name": "EPL channel 3 (Newcastle United v Sunderland)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/8f4ae93e-fb2f-46ce-9d02-2ec646e9f73b.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
