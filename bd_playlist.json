@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "01:00:38 AM 07-12-2026"
+        "last_update": "01:15:29 AM 07-12-2026"
     },
     "channels": [
         {
@@ -13,23 +13,6 @@
             "genre": "Sports",
             "tags": "sports,dynamic_live",
             "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/cc1e2ba4-e9df-4606-bcbf-7005cad2cd65.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "OyEz-ZgBEef-9-uVnhcx",
-            "channel_name": "EPL Channel 4 (Tottenham Hotspur v Arsenal)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/7d9bb2fe-c108-4970-9c35-bf32ee992a63.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
