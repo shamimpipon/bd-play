@@ -2,9 +2,12 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 12:30:32 PM 09-12-2026
+# last_update: 12:45:31 PM 09-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Fulham v Brentford)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/6e577487-3452-4dad-ba57-c77253d08726.png" group-title="Sports",EPL channel 1 (Fulham v Brentford)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="OyEz-ZgBEef-9-uVnhcx" tvg-name="EPL Channel 4 (Manchester City v Chelsea)" tvg-logo="https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/ebfee758-303d-4790-a60c-6e4513829974.png" group-title="Sports",EPL Channel 4 (Manchester City v Chelsea)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
