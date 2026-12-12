@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "07:45:27 PM 12-12-2026"
+        "last_update": "08:00:37 PM 12-12-2026"
     },
     "channels": [
         {
@@ -68,23 +68,6 @@
             "content_type": "Live_TV",
             "status": "PUBLISHED",
             "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "Ey9jtJoBNnOkwJLWw06R",
-            "channel_name": " BFL | Live 4 (Dhaka Wanderers Club v Arambagh Krira Shangha)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Ey9jtJoBNnOkwJLWw06R/posters/91dddb3a-5942-4ad7-b53c-fd24f2b52f6a.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/saff_live_4.m3u8",
             "stream_format": "HLS",
             "has_ads": "no",
             "access_status": "allow",
