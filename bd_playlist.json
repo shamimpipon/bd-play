@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "08:00:34 PM 13-12-2026"
+        "last_update": "08:15:27 PM 13-12-2026"
     },
     "channels": [
         {
@@ -13,40 +13,6 @@
             "genre": "Sports",
             "tags": "sports,dynamic_live",
             "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/1fc458b8-43aa-41c3-a68f-630e5117c6f7.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "Mi1QqZgBNnOkwJLWxggo",
-            "channel_name": "EPL channel 2 (Brighton and Hove Albion v Everton)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/ed1d1606-964f-46ed-87d8-f82af1c97630.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "Pi1TqZgBNnOkwJLWVggf",
-            "channel_name": "EPL channel 3 (Sunderland v Nottingham Forest)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/1d0b581c-a800-4779-b27f-a185387b4285.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
