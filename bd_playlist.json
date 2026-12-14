@@ -3,16 +3,16 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "10:00:36 AM 14-12-2026"
+        "last_update": "10:15:28 AM 14-12-2026"
     },
     "channels": [
         {
             "channel_id": "JS1AqZgBNnOkwJLWlwg-",
-            "channel_name": "EPL channel 1 (Arsenal v Bournemouth)",
+            "channel_name": "EPL channel 1 (Hull City v Tottenham Hotspur)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/1fc458b8-43aa-41c3-a68f-630e5117c6f7.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/1710644d-8930-4bed-a97f-782e330a962f.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
