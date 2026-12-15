@@ -2,19 +2,10 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 05:00:35 PM 15-12-2026
+# last_update: 05:15:28 PM 15-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Brentford v Newcastle United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/48d3c735-1442-41a9-8528-925e5e8da28b.png" group-title="Sports",EPL channel 1 (Brentford v Newcastle United)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="HHnAgJkBcqxnFHJBabwO" tvg-name="FC | Live 1 (Dhaka Wanderers Club v Bangladesh Police FC)" tvg-logo="https://assets-prod.services.toffeelive.com/HHnAgJkBcqxnFHJBabwO/posters/be59fabb-3ea4-4f8a-8cae-3724e84583ed.png" group-title="Sports",FC | Live 1 (Dhaka Wanderers Club v Bangladesh Police FC)
-https://toffee.shamim-iptv.workers.dev/live/saff_live_1.m3u8
-
-#EXTINF:-1 tvg-id="MXnGgJkBcqxnFHJBILyR" tvg-name="FC | Live 2 (Mohammedan SC Ltd. v City Club)" tvg-logo="https://assets-prod.services.toffeelive.com/MXnGgJkBcqxnFHJBILyR/posters/ccf7e794-712a-4f1d-950d-d837ed2f7504.png" group-title="Sports",FC | Live 2 (Mohammedan SC Ltd. v City Club)
-https://toffee.shamim-iptv.workers.dev/live/saff_live_2.m3u8
-
-#EXTINF:-1 tvg-id="LnlKhJkBcqxnFHJBU8GM" tvg-name="BFL | Live 3 (PWD Sports Club v Arambagh Krira Shangha)" tvg-logo="https://assets-prod.services.toffeelive.com/LnlKhJkBcqxnFHJBU8GM/posters/e178d052-bd12-4340-bf68-f3754a20ca40.png" group-title="Sports",BFL | Live 3 (PWD Sports Club v Arambagh Krira Shangha)
-https://toffee.shamim-iptv.workers.dev/live/saff_live_3.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
 https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1796228835~Starts=1796225235~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYjU1YTQ4MGEtYzczMC00YjI1LTg5OTEtYjYzMjk2YTE3MWMyIn0~Signature=mXHptBuuFBx7CE4eouzliAHOo2JL6ZS8MqPKPEbneb4A_ZDa-uOsbdZIfeeGfhTnrij_YTXxx_244jtRFhsfCQ
