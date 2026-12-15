@@ -2,9 +2,9 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 11:00:54 AM 15-12-2026
+# last_update: 11:15:26 AM 15-12-2026
 
-#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Hull City v Tottenham Hotspur)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/1710644d-8930-4bed-a97f-782e330a962f.png" group-title="Sports",EPL channel 1 (Hull City v Tottenham Hotspur)
+#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Brentford v Newcastle United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/48d3c735-1442-41a9-8528-925e5e8da28b.png" group-title="Sports",EPL channel 1 (Brentford v Newcastle United)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="HHnAgJkBcqxnFHJBabwO" tvg-name="FC | Live 1 (Dhaka Wanderers Club v Bangladesh Police FC)" tvg-logo="https://assets-prod.services.toffeelive.com/HHnAgJkBcqxnFHJBabwO/posters/be59fabb-3ea4-4f8a-8cae-3724e84583ed.png" group-title="Sports",FC | Live 1 (Dhaka Wanderers Club v Bangladesh Police FC)
