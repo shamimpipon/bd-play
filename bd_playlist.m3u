@@ -2,18 +2,9 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 11:00:34 PM 20-12-2026
+# last_update: 11:15:27 PM 20-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Brighton and Hove Albion v Ipswich Town)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3a1de2e5-f8bd-4135-b823-b48b7c7b61e3.png" group-title="Sports",EPL channel 1 (Brighton and Hove Albion v Ipswich Town)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="Mi1QqZgBNnOkwJLWxggo" tvg-name="EPL channel 2 (Nottingham Forest v Everton)" tvg-logo="https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/fbb61316-1020-4f8c-bf9e-6a4b851f515d.png" group-title="Sports",EPL channel 2 (Nottingham Forest v Everton)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="Pi1TqZgBNnOkwJLWVggf" tvg-name="EPL channel 3 (Sunderland v Crystal Palace)" tvg-logo="https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/1f83e910-da5f-44fc-a439-82dab03e24b1.png" group-title="Sports",EPL channel 3 (Sunderland v Crystal Palace)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="OyEz-ZgBEef-9-uVnhcx" tvg-name="EPL Channel 4 (Arsenal v Manchester United)" tvg-logo="https://assets-prod.services.toffeelive.com/OyEz-ZgBEef-9-uVnhcx/posters/49ab8b8e-8021-456e-8be9-6deb73a649de.png" group-title="Sports",EPL Channel 4 (Arsenal v Manchester United)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
