@@ -2,7 +2,7 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 02:15:29 AM 27-12-2026
+# last_update: 02:30:30 AM 27-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Aston Villa v Leeds United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/422aab01-e52c-4bf4-96a0-6b871220df47.png" group-title="Sports",EPL channel 1 (Aston Villa v Leeds United)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
@@ -11,9 +11,6 @@ https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="Pi1TqZgBNnOkwJLWVggf" tvg-name="EPL channel 3 (Fulham v Brighton and Hove Albion)" tvg-logo="https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/a8d98553-8fea-4409-b505-9e3e6db99ab4.png" group-title="Sports",EPL channel 3 (Fulham v Brighton and Hove Albion)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="6y_b4poBNnOkwJLWmn7X" tvg-name="EPL Channel 6 (Hull City v Liverpool)" tvg-logo="https://assets-prod.services.toffeelive.com/6y_b4poBNnOkwJLWmn7X/posters/a93a20f1-ff75-4298-b117-972207abd26e.png" group-title="Sports",EPL Channel 6 (Hull City v Liverpool)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
