@@ -2,9 +2,12 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 01:00:33 AM 28-12-2026
+# last_update: 01:15:24 AM 28-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Crystal Palace v Arsenal)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/f4783abd-c713-4f9b-9439-655f30d7cbec.png" group-title="Sports",EPL channel 1 (Crystal Palace v Arsenal)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="Pi1TqZgBNnOkwJLWVggf" tvg-name="EPL channel 3 (Manchester United v Nottingham Forest)" tvg-logo="https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/9e709fa1-ce36-44f8-a2d5-57b7d0bfdda8.png" group-title="Sports",EPL channel 3 (Manchester United v Nottingham Forest)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
