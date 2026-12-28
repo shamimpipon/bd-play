@@ -2,9 +2,15 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 11:45:32 PM 28-12-2026
+# last_update: 12:00:39 AM 29-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Hull City v Leeds United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png" group-title="Sports",EPL channel 1 (Hull City v Leeds United)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="Mi1QqZgBNnOkwJLWxggo" tvg-name="EPL channel 2 (Tottenham Hotspur v Brighton and Hove Albion)" tvg-logo="https://assets-prod.services.toffeelive.com/Mi1QqZgBNnOkwJLWxggo/posters/7714dadb-7d7e-4789-9074-15019dd62c57.png" group-title="Sports",EPL channel 2 (Tottenham Hotspur v Brighton and Hove Albion)
+https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="Pi1TqZgBNnOkwJLWVggf" tvg-name="EPL channel 3 (Everton v Manchester City)" tvg-logo="https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/0dcd10bb-6e08-42c1-acbf-ab4f408ca91b.png" group-title="Sports",EPL channel 3 (Everton v Manchester City)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
