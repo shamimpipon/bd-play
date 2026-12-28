@@ -2,7 +2,7 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 12:00:39 AM 29-12-2026
+# last_update: 12:15:28 AM 29-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Hull City v Leeds United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png" group-title="Sports",EPL channel 1 (Hull City v Leeds United)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
@@ -12,6 +12,15 @@ https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="Pi1TqZgBNnOkwJLWVggf" tvg-name="EPL channel 3 (Everton v Manchester City)" tvg-logo="https://assets-prod.services.toffeelive.com/Pi1TqZgBNnOkwJLWVggf/posters/0dcd10bb-6e08-42c1-acbf-ab4f408ca91b.png" group-title="Sports",EPL channel 3 (Everton v Manchester City)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
+
+#EXTINF:-1 tvg-id="HHnAgJkBcqxnFHJBabwO" tvg-name="FC | Live 1 (Bashundhara Kings v PWD Sports Club )" tvg-logo="https://assets-prod.services.toffeelive.com/HHnAgJkBcqxnFHJBabwO/posters/fcbc3072-7fad-4011-95c3-d49e8b8b6c2d.png" group-title="Sports",FC | Live 1 (Bashundhara Kings v PWD Sports Club )
+https://toffee.shamim-iptv.workers.dev/live/saff_live_1.m3u8
+
+#EXTINF:-1 tvg-id="MXnGgJkBcqxnFHJBILyR" tvg-name="FC | Live 2 (Bangladesh Police FC v Arambagh Krira Shangha )" tvg-logo="https://assets-prod.services.toffeelive.com/MXnGgJkBcqxnFHJBILyR/posters/684d28c0-0e43-45b0-9682-93d747257dd0.png" group-title="Sports",FC | Live 2 (Bangladesh Police FC v Arambagh Krira Shangha )
+https://toffee.shamim-iptv.workers.dev/live/saff_live_2.m3u8
+
+#EXTINF:-1 tvg-id="LnlKhJkBcqxnFHJBU8GM" tvg-name="FC | Live 3 (City Club v Dhaka Wanderers Club)" tvg-logo="https://assets-prod.services.toffeelive.com/LnlKhJkBcqxnFHJBU8GM/posters/60768e24-1a02-4d42-b034-9b2dee4acdaa.png" group-title="Sports",FC | Live 3 (City Club v Dhaka Wanderers Club)
+https://toffee.shamim-iptv.workers.dev/live/saff_live_3.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
 https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1796228835~Starts=1796225235~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYjU1YTQ4MGEtYzczMC00YjI1LTg5OTEtYjYzMjk2YTE3MWMyIn0~Signature=mXHptBuuFBx7CE4eouzliAHOo2JL6ZS8MqPKPEbneb4A_ZDa-uOsbdZIfeeGfhTnrij_YTXxx_244jtRFhsfCQ
