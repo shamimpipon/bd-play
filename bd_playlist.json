@@ -3,16 +3,16 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "09:45:30 AM 28-12-2026"
+        "last_update": "10:00:35 AM 28-12-2026"
     },
     "channels": [
         {
             "channel_id": "JS1AqZgBNnOkwJLWlwg-",
-            "channel_name": "EPL channel 1 (Crystal Palace v Arsenal)",
+            "channel_name": "EPL channel 1 (Hull City v Leeds United)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/f4783abd-c713-4f9b-9439-655f30d7cbec.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
