@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "04:45:26 AM 31-12-2026"
+        "last_update": "05:00:36 AM 31-12-2026"
     },
     "channels": [
         {
@@ -13,40 +13,6 @@
             "genre": "Sports",
             "tags": "sports,dynamic_live",
             "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "6y_b4poBNnOkwJLWmn7X",
-            "channel_name": "EPL Channel 6 (Aston Villa v Liverpool)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/6y_b4poBNnOkwJLWmn7X/posters/70386630-2333-45e5-8f41-753edca2fafd.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "li_llpsBNnOkwJLWzf3P",
-            "channel_name": "EPL channel 7 (Ipswich Town v Chelsea)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/li_llpsBNnOkwJLWzf3P/posters/113cbeef-4662-4691-823a-252219fcda78.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",

@@ -2,15 +2,9 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 04:45:26 AM 31-12-2026
+# last_update: 05:00:36 AM 31-12-2026
 
 #EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Hull City v Leeds United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png" group-title="Sports",EPL channel 1 (Hull City v Leeds United)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="6y_b4poBNnOkwJLWmn7X" tvg-name="EPL Channel 6 (Aston Villa v Liverpool)" tvg-logo="https://assets-prod.services.toffeelive.com/6y_b4poBNnOkwJLWmn7X/posters/70386630-2333-45e5-8f41-753edca2fafd.png" group-title="Sports",EPL Channel 6 (Aston Villa v Liverpool)
-https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
-
-#EXTINF:-1 tvg-id="li_llpsBNnOkwJLWzf3P" tvg-name="EPL channel 7 (Ipswich Town v Chelsea)" tvg-logo="https://assets-prod.services.toffeelive.com/li_llpsBNnOkwJLWzf3P/posters/113cbeef-4662-4691-823a-252219fcda78.png" group-title="Sports",EPL channel 7 (Ipswich Town v Chelsea)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD
