@@ -2,9 +2,9 @@
 # name: Shamim IPTV - Toffee Live
 # telegram: https://t.me/shamim_iptv
 # owner: Shamim IPTV
-# last_update: 10:30:29 AM 31-12-2026
+# last_update: 10:45:25 AM 31-12-2026
 
-#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Hull City v Leeds United)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png" group-title="Sports",EPL channel 1 (Hull City v Leeds United)
+#EXTINF:-1 tvg-id="JS1AqZgBNnOkwJLWlwg-" tvg-name="EPL channel 1 (Leeds United v Everton)" tvg-logo="https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/ed9136b9-e132-4839-84ff-3e76de2d7b62.png" group-title="Sports",EPL channel 1 (Leeds United v Everton)
 https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8
 
 #EXTINF:-1 tvg-id="py5j-JQBv9knK3AHxDTY" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://assets-prod.services.toffeelive.com/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="Sports",Sony Ten Sports 1 HD

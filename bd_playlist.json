@@ -3,16 +3,16 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "10:30:29 AM 31-12-2026"
+        "last_update": "10:45:25 AM 31-12-2026"
     },
     "channels": [
         {
             "channel_id": "JS1AqZgBNnOkwJLWlwg-",
-            "channel_name": "EPL channel 1 (Hull City v Leeds United)",
+            "channel_name": "EPL channel 1 (Leeds United v Everton)",
             "category": "Sports",
             "genre": "Sports",
             "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png",
+            "logo_url": "https://assets-prod.services.toffeelive.com/JS1AqZgBNnOkwJLWlwg-/posters/ed9136b9-e132-4839-84ff-3e76de2d7b62.png",
             "is_premium": "Premium",
             "content_type": "Live_TV",
             "status": "PUBLISHED",
