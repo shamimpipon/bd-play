@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "04:49:00 PM 01-01-2027"
+        "last_update": "05:00:35 PM 01-01-2027"
     },
     "channels": [
         {
@@ -51,40 +51,6 @@
             "content_type": "Live_TV",
             "status": "PUBLISHED",
             "stream_url": "https://toffee.shamim-iptv.workers.dev/live/saff_live_2.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "LnlKhJkBcqxnFHJBU8GM",
-            "channel_name": "BFL | Live 3 (Mohammedan SC Ltd. v Brothers Union Ltd.)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/LnlKhJkBcqxnFHJBU8GM/posters/546a25f2-7cef-4aae-a104-17191717c663.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/saff_live_3.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "Ey9jtJoBNnOkwJLWw06R",
-            "channel_name": " BFL | Live 4 (Arambagh Krira Shangha v PWD Sports Club)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/Ey9jtJoBNnOkwJLWw06R/posters/24304431-0839-4a24-999d-138c8fdc420b.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/saff_live_4.m3u8",
             "stream_format": "HLS",
             "has_ads": "no",
             "access_status": "allow",
