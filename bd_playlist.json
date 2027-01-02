@@ -3,7 +3,7 @@
         "name": "Shamim IPTV - Toffee Live",
         "telegram": "https://t.me/shamim_iptv",
         "owner": "Shamim IPTV",
-        "last_update": "04:45:25 PM 02-01-2027"
+        "last_update": "05:00:31 PM 02-01-2027"
     },
     "channels": [
         {
@@ -136,40 +136,6 @@
             "content_type": "Live_TV",
             "status": "PUBLISHED",
             "stream_url": "https://toffee.shamim-iptv.workers.dev/live/epl_channel_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "HHnAgJkBcqxnFHJBabwO",
-            "channel_name": "BFL | Live 1 (Fakirerpool Young Mens Club v Chattogram City FC)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/HHnAgJkBcqxnFHJBabwO/posters/5e256ded-35cc-4cb6-8f3e-600707db2d0b.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/saff_live_1.m3u8",
-            "stream_format": "HLS",
-            "has_ads": "no",
-            "access_status": "allow",
-            "cookie": "",
-            "is_dynamic": true
-        },
-        {
-            "channel_id": "MXnGgJkBcqxnFHJBILyR",
-            "channel_name": "BFL | Live 2 (Bangladesh Police FC v Bashundhara Kings)",
-            "category": "Sports",
-            "genre": "Sports",
-            "tags": "sports,dynamic_live",
-            "logo_url": "https://assets-prod.services.toffeelive.com/MXnGgJkBcqxnFHJBILyR/posters/006232cd-7e7c-451e-9ebb-47b1bdabfb66.png",
-            "is_premium": "Premium",
-            "content_type": "Live_TV",
-            "status": "PUBLISHED",
-            "stream_url": "https://toffee.shamim-iptv.workers.dev/live/saff_live_2.m3u8",
             "stream_format": "HLS",
             "has_ads": "no",
             "access_status": "allow",
